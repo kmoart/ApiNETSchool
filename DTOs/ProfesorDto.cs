@@ -1,0 +1,11 @@
+﻿namespace ApiNETSchool.DTOs
+{
+    public class ProfesorDto
+    {
+        public int Id { get; set; }
+
+        public string Nombre { get; set; } = string.Empty;
+
+        public string? AltImg { get; set; }
+    }
+}
