@@ -63,7 +63,18 @@ namespace ApiNETSchool.Controllers
             var eliminado = await _service.DeleteStudent(id);
             if (eliminado == 0)
             {
-                return NotFound();
+                return NotFound(new
+                {
+                    mensaje = "El estudiante no existe."
+                });
+            }
+
+            if (eliminado == -1)
+            {
+                return Conflict(new
+                {
+                    mensaje = "No se puede eliminar el estudiante porque tiene notas asociadas."
+                });
             }
 
             return NoContent();

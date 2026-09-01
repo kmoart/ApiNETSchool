@@ -69,7 +69,18 @@ namespace ApiNETSchool.Controllers
 
             if (eliminado == 0)
             {
-                return NotFound();
+                return NotFound(new
+                {
+                    mensaje = "El profesor no existe."
+                });
+            }
+
+            if (eliminado == -1)
+            {
+                return Conflict(new
+                {
+                    mensaje = "No se puede eliminar el profesor porque tiene notas asociadas."
+                });
             }
 
             return NoContent();

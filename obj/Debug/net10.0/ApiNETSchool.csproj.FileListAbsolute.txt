@@ -167,3 +167,4 @@ C:\Users\camo_\source\repos\ApiNETSchool\ApiNETSchool\obj\Debug\net10.0\refint\A
 C:\Users\camo_\source\repos\ApiNETSchool\ApiNETSchool\obj\Debug\net10.0\ApiNETSchool.pdb
 C:\Users\camo_\source\repos\ApiNETSchool\ApiNETSchool\obj\Debug\net10.0\ApiNETSchool.genruntimeconfig.cache
 C:\Users\camo_\source\repos\ApiNETSchool\ApiNETSchool\obj\Debug\net10.0\ref\ApiNETSchool.dll
+C:\Users\camo_\source\repos\ApiNETSchool\ApiNETSchool\obj\Debug\net10.0\ApiNETSchool.sourcelink.json

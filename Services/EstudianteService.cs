@@ -75,6 +75,13 @@ namespace ApiNETSchool.Services
                 return 0;
             }
 
+            //Retorna -1 si tiene notas asociadas
+            var tieneNotas = await _context.Nota
+                .AnyAsync(n => n.IdEstudiante == id);
+
+            if (tieneNotas)
+                return -1;
+
             // 2) Marcar como borrado
             _context.Estudiantes.Remove(estudiante);
 
